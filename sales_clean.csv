@@ -1,0 +1,9 @@
+id_pedido;data;produto;categoria;quantidade;preco_unitario;status;cliente_id;receita
+1;2023-10-01;Notebook;Eletrônicos;1;5000,0;entregue;101;5000,0
+2;2023-02-10;Mouse;Periféricos;2;150,0;concluído;102;300,0
+3;2023-10-03;Teclado;Periféricos;1;250,0;cancelado;103;250,0
+3;2023-10-03;Teclado;Periféricos;1;250,0;concluído;103;250,0
+4;2023-10-04;Monitor;Eletrônicos;1;1200,0;concluído;104;1200,0
+5;2023-05-10;Mouse;Periféricos;5;150,0;entregue;102;750,0
+6;2023-10-06;Notebook;Eletrônicos;2;5000,0;cancelado;105;10000,0
+7;2023-10-07;Teclado;Periféricos;1;250,0;concluído;106;250,0
